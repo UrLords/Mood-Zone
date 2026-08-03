@@ -12,6 +12,10 @@ MoodZone is a music discovery experience built around mood, motion, and personal
 
 </div>
 
+<p align="center">
+  <img src=".github/images/moodzone-preview.png" alt="MoodZone homepage with music search, orbiting albums, and audio player" width="100%" />
+</p>
+
 ## Highlights
 
 - Discover tracks by search, mood, and genre
